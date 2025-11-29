@@ -42,8 +42,7 @@ const PostDetail: React.FC = () => {
     if (id) {
       fetchPostById(id);
     }
-    
-  }, [id]);
+  }, [id, fetchPostById]);
 
   const handleBack = () => {
     navigate('/feed');

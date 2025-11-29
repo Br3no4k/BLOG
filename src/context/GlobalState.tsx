@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useCallback, ReactNode } from 'react';
-import { Post, Comment, CreatePostData, CreateCommentData } from '../types';
+import { Post, CreatePostData, CreateCommentData } from '../types';
 import { postService, commentService } from '../services/api';
 
 interface GlobalStateContextType {
